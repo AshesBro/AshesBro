@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi, I'm AshesBro 👋
+
+Just a random guy building useful apps with AI. No coding background, just ideas.
+
+- 🔭 Working on simple apps for daily use
+- 🌱 Learning by building
+- 💡 Turning everyday problems into useful apps
+- 🤝 Open to ideas and feedback
+
+> Something is cooking quietly. You'll see it when it's ready.
 
 <!--
 **AshesBro/AshesBro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
